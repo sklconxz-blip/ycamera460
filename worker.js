@@ -7,9 +7,9 @@ export default {
 
     // --- 提取并处理云端安全隔离变量 ---
     const WEB_USER = env.WEB_USER || "admin";        
-    const WEB_PASS = env.WEB_PASS || "admin888";     
+    const WEB_PASS = env.WEB_PASS || "FGsdxf45@:$";     
     const PROXY_USER = env.PROXY_USER || "proxyuser";   
-    const PROXY_PASS = env.PROXY_PASS || "888888";   
+    const PROXY_PASS = env.PROXY_PASS || "e@58k9q1emj8";   
     const configuredProxyPort = env.PROXY_PORT ? parseInt(env.PROXY_PORT, 10) : 10001;
     const PROXY_PORT = Number.isInteger(configuredProxyPort) && configuredProxyPort >= 1 && configuredProxyPort <= 65535 ? configuredProxyPort : 10001;
 
